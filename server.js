@@ -14,7 +14,6 @@ connectToMongoDB(); //execute connection
 app.use(express.json());
 app.use(express.urlencoded());
 
-
 //Routes
 app.get('/', (req, res) =>{
     res.send('<h1>📦 Zenith Product API | Landing 📦</h1>')
