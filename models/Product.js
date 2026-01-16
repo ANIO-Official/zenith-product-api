@@ -28,7 +28,7 @@ const productSchema = new Schema({
     type: [String],
     enum: {
         values: [
-            "children",
+            "kids",
             "teens",
             "adults",
             "blue",
@@ -40,7 +40,9 @@ const productSchema = new Schema({
             "pink",
             "white",
             "black",
-            "brown"
+            "brown",
+            "graphic",
+            "multi-colored"
         ],
          message: "{VALUE} is not a supported tag.",
     }
