@@ -1,0 +1,262 @@
+[
+  {
+    "name": "JuneBug Apple Patterned Shirt",
+    "description": "A white shirt with red apple patterning.",
+    "price": 5,
+    "category": "Kids Clothing",
+    "inStock": true,
+    "tags": [
+      "kids",
+      "white",
+      "red"
+    ]
+  },
+  {
+    "name": "JuneBug Apple Patterned Shorts",
+    "description": "A pair of red shorts with white apple patterning and green leaves.",
+    "price": 10,
+    "category": "Kids Clothing",
+    "inStock": false,
+    "tags": [
+      "kids",
+      "white",
+      "red",
+      "green"
+    ]
+  },
+  {
+    "name": "Kat Kotoure Golden Heels",
+    "description": "A pair of bright golden 3 inch heels with a white bow fashioning the ankle strap.",
+    "price": 78.52,
+    "category": "Shoes",
+    "inStock": true,
+    "tags": [
+      "adults",
+      "yellow"
+    ]
+  },
+  {
+    "name": "Dave's Best Graphic Tee",
+    "description": "A graphic t-shirt showing the hit character Dave from Dave's Best",
+    "price": 10.99,
+    "category": "Graphic-Tee",
+    "inStock": true,
+    "tags": [
+      "adults",
+      "teens",
+      "graphic",
+      "brown"
+    ]
+  },
+  {
+    "name": "Amy Winehouse Tank",
+    "description": "A tank top with an artwork in loving memory and admiration of Amy Winehouse.",
+    "price": 15.88,
+    "category": "Teen Clothing",
+    "inStock": true,
+    "tags": [
+      "teens",
+      "adults",
+      "graphic"
+    ]
+  },
+  {
+    "name": "Erin Yae Converse",
+    "description": "A pair of Converse Sneakers designed by Erin Yae.",
+    "price": 45.62,
+    "category": "Shoes",
+    "inStock": true,
+    "tags": [
+      "teens",
+      "adults",
+      "graphic",
+      "multi-colored"
+    ]
+  },
+  {
+    "name": "Roses Are Red Scarf",
+    "description": "A deep red wool scarf with a removable rose charm to match.",
+    "price": 18.99,
+    "category": "Seasonal",
+    "inStock": false,
+    "tags": [
+      "teens",
+      "adults",
+      "red"
+    ]
+  },
+  {
+    "name": "Violets Stay True Leggings",
+    "description": "A pair of blue leggs with violet flower patterning.",
+    "price": 10.27,
+    "category": "Seasonal",
+    "inStock": true,
+    "tags": [
+      "teens",
+      "adults",
+      "blue",
+      "purple"
+    ]
+  },
+  {
+    "name": "March On Fedora",
+    "description": "A black fedora with a white band and golden M charm.",
+    "price": 33.33,
+    "category": "Seasonal",
+    "inStock": true,
+    "tags": [
+      "kids",
+      "teens",
+      "adults",
+      "black",
+      "white"
+    ]
+  },
+  {
+    "name": "D&C Hair Clips",
+    "description": "A pack of 5 hair clips with fruit Theming. Specifically, apples, oranges, and bananas.",
+    "price": 2.99,
+    "category": "Accessories",
+    "inStock": false,
+    "tags": [
+      "kids",
+      "teens",
+      "adults",
+      "multi-colored"
+    ]
+  },
+  {
+    "name": "The Sims Graphic Tee",
+    "description": "A graphic t-shirt showing a reference to the Sims 1 by EA Games.",
+    "price": 8.99,
+    "category": "Teen Clothing",
+    "inStock": true,
+    "tags": [
+      "adults",
+      "teens",
+      "graphic"
+    ]
+  },
+  {
+    "name": "Blue's Clues Baby Sneakers",
+    "description": "Sneakers for very young children & babies, themed with a Blue's Clues pattern.",
+    "price": 20.10,
+    "category": "Kids Clothing",
+    "inStock": false,
+    "tags": [
+      "kids",
+      "blue"
+    ]
+  },
+  {
+    "name": "Better Bibs Pinkish Bib",
+    "description": "A pink baby bib for meal time.",
+    "price": 4.25,
+    "category": "Baby Care",
+    "inStock": true,
+    "tags": [
+      "kids",
+      "pink"
+    ]
+  },
+  {
+    "name": "Lacey and Joyous Bracelet",
+    "description": "A combined lace and silver chain braclet with cute cat charms.",
+    "price": 34.10,
+    "category": "Accessories",
+    "inStock": true,
+    "tags": [
+      "kids",
+      "adults",
+      "teens",
+      "multi-colored"
+    ]
+  },
+  {
+    "name": "King & Queen Patterned Jacket",
+    "description": "A jacket with the king and queen of playing cards displayed.",
+    "price": 20,
+    "category": "General Clothing",
+    "inStock": true,
+    "tags": [
+      "adults",
+      "teens",
+      "multi-colored",
+      "graphic"
+    ]
+  },
+  {
+    "name": "The Homecoming Golf T-Shirt",
+    "description": "A t-shirt with the words Homecoming Golf on it.",
+    "price": 5,
+    "category": "General Clothing",
+    "inStock": false,
+    "tags": [
+      "adults",
+      "teens",
+      "multi-colored"
+    ]
+  },
+  {
+    "name": "Campbell's Soup Hat",
+    "description": "A basball cap hat with the campbell's soup logo and coloring.",
+    "price": 20.01,
+    "category": "Seasonal",
+    "inStock": true,
+    "tags": [
+      "adults",
+      "teens",
+      "red",
+      "white"
+    ]
+  },
+  {
+    "name": "Six Seven Roblox Graphic Tee",
+    "description": "A cringey graphic t-shirt to give to your child as a prank gift.",
+    "price": 6.70,
+    "category": "Kids Clothing",
+    "inStock": false,
+    "tags": [
+      "kids",
+      "graphic",
+      "blue",
+      "red"
+    ]
+  },
+  {
+    "name": "A Modest Amount of Wine Party Dress",
+    "description": "A knee length red-purple wine colored party dress with leg splits and black lace acccents.",
+    "price": 97.33,
+    "category": "General Clothing",
+    "inStock": true,
+    "tags": [
+      "adults",
+      "red",
+      "purple"
+    ]
+  },
+  {
+    "name": "Denny La'belle Golden Choker",
+    "description": "A 2 inch thick golden choker by Denny La'belle.",
+    "price": 250,
+    "category": "Accessories",
+    "inStock": true,
+    "tags": [
+      "adults",
+      "yellow"
+    ]
+  },
+  {
+    "name": "Hello Kitty Underwear (All Sizes)",
+    "description": "A 6 pack of underwear with various Hello Kitty patterning.",
+    "price": 16.99,
+    "category": "Undergarments",
+    "inStock": true,
+    "tags": [
+      "kids",
+      "teens",
+      "adults",
+      "multi-colored"
+    ]
+  }
+]
